@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0F2447">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Private social content demo for iSave Insurance Agency — three ready-to-post Reels, graphics, and captions for Texas and New Mexico contractors.">
+  <meta property="og:title" content="iSave Insurance Agency — Social Content Demo">
+  <meta property="og:description" content="Three ready-to-post Reels, graphics, and captions for Texas & New Mexico contractors.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://jnajera1211-ui.github.io/isave-demo/assets/post2-growth.png">
+  <meta property="og:url" content="https://jnajera1211-ui.github.io/isave-demo/">
+  <title>iSave Insurance Agency · Social Content Demo</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0F2447;
+      --navy-deep: #0A1A33;
+      --navy-mid: #17315C;
+      --gold: #E5A93C;
+      --gold-soft: #F3D08A;
+      --white: #FFFFFF;
+      --card: #F7F5F0;
+      --ink: #142033;
+      --muted: #5B6A80;
+      --line: rgba(229, 169, 60, 0.35);
+      --shadow: 0 16px 40px rgba(10, 26, 51, 0.18);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--navy-deep);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .gold-bar {
+      height: 5px;
+      background: linear-gradient(90deg, #C48A22, var(--gold), #F3D08A, var(--gold), #C48A22);
+    }
+
+    header.hero {
+      background:
+        radial-gradient(1200px 400px at 50% -80px, rgba(229, 169, 60, 0.16), transparent 60%),
+        linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 36px 20px 28px;
+    }
+
+    .eyebrow {
+      font-family: Oswald, Inter, sans-serif;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      font-size: 0.72rem;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .eyebrow::after {
+      content: "";
+      display: block;
+      width: 48px;
+      height: 2px;
+      background: var(--gold);
+      margin: 8px auto 0;
+    }
+
+    .wordmark {
+      font-family: Oswald, Inter, sans-serif;
+      font-weight: 700;
+      font-size: clamp(2.15rem, 9vw, 3.4rem);
+      letter-spacing: 0.02em;
+      line-height: 0.95;
+      text-transform: uppercase;
+    }
+
+    .wordmark span {
+      display: block;
+      font-size: 0.38em;
+      letter-spacing: 0.28em;
+      font-weight: 500;
+      color: var(--gold-soft);
+      margin-top: 6px;
+    }
+
+    .hero h1 {
+      font-family: Oswald, Inter, sans-serif;
+      font-weight: 600;
+      font-size: clamp(1.15rem, 4.4vw, 1.55rem);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin: 18px 0 10px;
+    }
+
+    .hero p {
+      max-width: 36rem;
+      margin: 0 auto;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 0.98rem;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 18px;
+      margin-top: 18px;
+      font-size: 0.88rem;
+      color: var(--gold-soft);
+    }
+
+    .hero-meta a {
+      color: var(--gold-soft);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(229, 169, 60, 0.4);
+    }
+
+    nav.jump {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(10, 26, 51, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+      padding: 10px 12px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    nav.jump a {
+      text-decoration: none;
+      font-family: Oswald, Inter, sans-serif;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      padding: 8px 11px;
+      border: 1px solid rgba(229, 169, 60, 0.35);
+      border-radius: 999px;
+      color: var(--gold-soft);
+      white-space: nowrap;
+    }
+
+    nav.jump a:hover,
+    nav.jump a:focus-visible {
+      background: var(--gold);
+      color: var(--navy);
+      border-color: var(--gold);
+      outline: none;
+    }
+
+    main {
+      width: min(1080px, calc(100% - 24px));
+      margin: 22px auto 0;
+      padding-bottom: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .post {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      scroll-margin-top: 64px;
+    }
+
+    .post-head {
+      background: var(--navy);
+      color: var(--white);
+      padding: 16px 18px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: Oswald, Inter, sans-serif;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.86rem;
+      color: var(--white);
+      line-height: 1.3;
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .badge .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 3px rgba(229, 169, 60, 0.25);
+      flex: 0 0 auto;
+    }
+
+    .lang {
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 700;
+      font-family: Inter, sans-serif;
+      color: var(--navy);
+      background: var(--gold);
+      border-radius: 999px;
+      padding: 4px 10px;
+    }
+
+    .post-body { padding: 18px; }
+
+    .media {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .media-block h3 {
+      font-family: Oswald, Inter, sans-serif;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      color: var(--navy-mid);
+      margin-bottom: 10px;
+    }
+
+    .reel {
+      width: min(100%, calc(min(68vh, 620px) * 9 / 16));
+      margin: 0 auto;
+    }
+
+    .reel video {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 9 / 16;
+      display: block;
+      background: #000;
+      border-radius: 16px;
+      box-shadow: 0 14px 34px rgba(15, 36, 71, 0.28);
+    }
+
+    .graphic img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      display: block;
+      border-radius: 14px;
+      box-shadow: 0 10px 28px rgba(15, 36, 71, 0.18);
+      background: var(--navy);
+    }
+
+    .caption-wrap {
+      margin-top: 20px;
+      background: var(--white);
+      border: 1px solid rgba(15, 36, 71, 0.08);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .caption-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      background: var(--navy);
+      color: var(--white);
+    }
+
+    .caption-bar h3 {
+      font-family: Oswald, Inter, sans-serif;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      white-space: nowrap;
+    }
+
+    .copy-btn {
+      appearance: none;
+      border: 0;
+      cursor: pointer;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: Inter, sans-serif;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 8px 14px;
+      border-radius: 999px;
+      min-height: 40px;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .copy-btn:hover { background: var(--gold-soft); }
+    .copy-btn:active { transform: scale(0.97); }
+    .copy-btn.copied { background: #d9f0a8; }
+
+    .caption {
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      font-family: Inter, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: var(--ink);
+      padding: 16px 16px 18px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: rgba(255, 255, 255, 0.86);
+      text-align: center;
+      padding: 0 20px calc(28px + env(safe-area-inset-bottom, 0px));
+    }
+
+    footer .gold-bar {
+      margin: 0 -20px 22px;
+    }
+
+    footer .wordmark-sm {
+      font-family: Oswald, Inter, sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--white);
+      font-size: 1.05rem;
+    }
+
+    footer p {
+      margin-top: 8px;
+      font-size: 0.9rem;
+    }
+
+    footer a { color: var(--gold); text-decoration: none; }
+    footer .note {
+      margin-top: 14px;
+      color: rgba(255, 255, 255, 0.55);
+      font-size: 0.8rem;
+    }
+
+    @media (min-width: 860px) {
+      .post-body { padding: 24px; }
+      .media {
+        grid-template-columns: minmax(240px, 300px) minmax(0, 1fr);
+        align-items: start;
+        gap: 28px;
+      }
+      .reel { width: 100%; }
+      .graphic { max-width: 520px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .copy-btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="gold-bar"></div>
+  <header class="hero">
+    <p class="eyebrow">Private Content Demo</p>
+    <div class="wordmark">iSave<span>Insurance Agency</span></div>
+    <h1>3 Ready-to-Post Reels &amp; Graphics</h1>
+    <p>Tap play on each 8-second Reel, preview the matching feed graphic, and copy the caption when you’re ready to post. Nothing here has been published yet.</p>
+    <div class="hero-meta">
+      <span>El Paso, TX</span>
+      <a href="tel:9158598686">(915) 859-8686</a>
+      <a href="https://isaveinsurance.com" target="_blank" rel="noopener">isaveinsurance.com</a>
+    </div>
+  </header>
+
+  <nav class="jump" aria-label="Jump to posts">
+    <a href="#post-1">Post 1 · Myth-Buster</a>
+    <a href="#post-2">Post 2 · $100K+ Bids</a>
+    <a href="#post-3">Post 3 · Español</a>
+  </nav>
+
+  <main>
+    <article class="post" id="post-1">
+      <div class="post-head">
+        <div class="badge"><span class="dot" aria-hidden="true"></span>Post 1 · Myth-Buster · English</div>
+      </div>
+      <div class="post-body">
+        <div class="media">
+          <div class="media-block">
+            <h3>8-Second Reel</h3>
+            <div class="reel">
+              <video controls playsinline preload="metadata" poster="assets/poster1-mythbuster.jpg" title="Post 1 Reel: City bond vs. performance bond">
+                <source src="assets/isave-video1-mythbuster.mp4" type="video/mp4">
+                Sorry, your browser can’t play this video.
+              </video>
+            </div>
+          </div>
+          <div class="media-block">
+            <h3>Feed Graphic · 1080×1080</h3>
+            <div class="graphic">
+              <img src="assets/post1-mythbuster.png" alt="iSave Insurance Agency graphic: Know the Difference between a City $50K registration bond and a Payment &amp; Performance Bond, with Texas, New Mexico, and federal thresholds." width="1080" height="1080">
+            </div>
+          </div>
+        </div>
+        <div class="caption-wrap">
+          <div class="caption-bar">
+            <h3>Ready-to-post caption</h3>
+            <button type="button" class="copy-btn" data-caption="caption-1">Copy Caption</button>
+          </div>
+          <pre class="caption" id="caption-1">El Paso contractors: your $50K City bond won't let you win a public bid.
+
+A lot of great contractors find this out the hard way right before a bid deadline.
+
+Your City of El Paso contractor registration bond lets you pull permits, but city, county, school, and state contracts usually require Payment &amp; Performance Surety Bonds before they'll award the job:
+• Texas public work: Payment bonds over $25K ($50K for cities), Performance bonds over $100K
+• New Mexico public work: Both over $25K
+• Federal jobs: Over $150K
+
+Don't wait until bid week to find out what your bonding limit is. We work with multiple surety markets across Texas and New Mexico to help contractors qualify for bigger projects.
+
+Call (915) 859-8686 or visit isaveinsurance.com to check your bonding limit before your next bid.
+
+iSave Insurance Agency | El Paso, TX</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="post" id="post-2">
+      <div class="post-head">
+        <div class="badge"><span class="dot" aria-hidden="true"></span>Post 2 · $100K+ Bids · English</div>
+      </div>
+      <div class="post-body">
+        <div class="media">
+          <div class="media-block">
+            <h3>8-Second Reel</h3>
+            <div class="reel">
+              <video controls playsinline preload="metadata" poster="assets/poster2-jobsite.jpg" title="Post 2 Reel: Check bonding limits before $100K+ bid day">
+                <source src="assets/isave-video2-jobsite.mp4" type="video/mp4">
+                Sorry, your browser can’t play this video.
+              </video>
+            </div>
+          </div>
+          <div class="media-block">
+            <h3>Feed Graphic · 1080×1080</h3>
+            <div class="graphic">
+              <img src="assets/post2-growth.png" alt="iSave Insurance Agency graphic: Ready for $100K+ contracts? Check your bonding limit before bid day, with payment and performance bonds and SBA-backed options." width="1080" height="1080">
+            </div>
+          </div>
+        </div>
+        <div class="caption-wrap">
+          <div class="caption-bar">
+            <h3>Ready-to-post caption</h3>
+            <button type="button" class="copy-btn" data-caption="caption-2">Copy Caption</button>
+          </div>
+          <pre class="caption" id="caption-2">Turning down bigger commercial or city jobs because of bonding limits?
+
+You already have the crew, the trucks, and the track record. The only thing sitting between you and $100K+ contracts shouldn't be paperwork.
+
+At iSave Insurance Agency, we help general contractors and subcontractors in Texas &amp; New Mexico line up Payment &amp; Performance Surety Bonds — and explore SBA-backed surety bond options when you're ready to stretch into larger bids.
+
+Get pre-qualified before the RFP drops so you can bid with confidence.
+
+(915) 859-8686 | isaveinsurance.com
+Comment "BOND" or message us and we'll walk you through what you need in 2 minutes.
+
+iSave Insurance Agency | Licensed in TX &amp; NM</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="post" id="post-3">
+      <div class="post-head">
+        <div class="badge"><span class="dot" aria-hidden="true"></span>Post 3 · TX &amp; NM Contractors · Español</div>
+      </div>
+      <div class="post-body">
+        <div class="media">
+          <div class="media-block">
+            <h3>Reel de 8 segundos</h3>
+            <div class="reel">
+              <video controls playsinline preload="metadata" poster="assets/poster3-spanish.jpg" title="Post 3 Reel: Fianzas para contratistas en Texas y Nuevo México">
+                <source src="assets/isave-video3-spanish.mp4" type="video/mp4">
+                Lo sentimos, tu navegador no puede reproducir este video.
+              </video>
+            </div>
+          </div>
+          <div class="media-block">
+            <h3>Gráfico para el feed · 1080×1080</h3>
+            <div class="graphic">
+              <img src="assets/post3-spanish.png" alt="Gráfico de iSave Insurance Agency: Gana contratos más grandes. Tres pasos para cotizar, revisar tu límite de fianza y ganar el contrato con confianza." width="1080" height="1080">
+            </div>
+          </div>
+        </div>
+        <div class="caption-wrap">
+          <div class="caption-bar">
+            <h3>Leyenda lista</h3>
+            <button type="button" class="copy-btn" data-caption="caption-3">Copy Caption</button>
+          </div>
+          <pre class="caption" id="caption-3">Contratistas en El Paso y Nuevo México: ¿listos para cotizar proyectos más grandes?
+
+Muchos contratistas pierden contratos de ciudad, condado o estado por una sola razón: no tenían lista su Fianza de Pago y Cumplimiento (Payment &amp; Performance Surety Bond) a tiempo.
+
+En iSave Insurance Agency trabajamos con múltiples compañías afianzadoras para ayudarte a calificar para fianzas de contratistas y negocios en Texas y Nuevo México — y revisar opciones respaldadas por la SBA para que los límites de fianza no frenen tu crecimiento.
+
+No esperes hasta la semana del concurso.
+Llámanos hoy al (915) 859-8686 o entra a isaveinsurance.com.
+
+iSave Insurance Agency | El Paso, TX</pre>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <div class="gold-bar"></div>
+    <div class="wordmark-sm">iSave Insurance Agency</div>
+    <p>
+      <a href="tel:9158598686">(915) 859-8686</a>
+      ·
+      <a href="https://isaveinsurance.com" target="_blank" rel="noopener">isaveinsurance.com</a>
+    </p>
+    <p class="note">Private demo for review only. Nothing has been posted.</p>
+  </footer>
+  <div class="gold-bar"></div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll(".copy-btn");
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", async function () {
+          const target = document.getElementById(btn.getAttribute("data-caption"));
+          if (!target) return;
+          const text = target.textContent.replace(/^\n+|\n+$/g, "");
+          const original = "Copy Caption";
+          try {
+            await navigator.clipboard.writeText(text);
+          } catch (err) {
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.left = "-9999px";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          btn.textContent = "Copied!";
+          btn.classList.add("copied");
+          setTimeout(function () {
+            btn.textContent = original;
+            btn.classList.remove("copied");
+          }, 2000);
+        });
+      });
+
+      const videos = Array.from(document.querySelectorAll("video"));
+      videos.forEach(function (video) {
+        video.addEventListener("play", function () {
+          videos.forEach(function (other) {
+            if (other !== video && !other.paused) other.pause();
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
